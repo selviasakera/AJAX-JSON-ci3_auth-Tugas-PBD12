@@ -23,7 +23,7 @@ defined('BASEPATH') OR exit('No direct script access allowed');
 | a PHP script and you can easily do that on your own.
 |
 */
-$config['base_url']              = 'http://localhost/ci3_auth/';
+$config['base_url'] = 'http://localhost/ci3_auth/';
 $config['csrf_protection']       = TRUE;
 $config['sess_driver']           = 'files';
 $config['sess_save_path']        = FCPATH . 'application/sessions/';
